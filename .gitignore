@@ -184,3 +184,4 @@ temp/
 # Docker
 .docker/
 docker-compose.override.yml
+cache/
